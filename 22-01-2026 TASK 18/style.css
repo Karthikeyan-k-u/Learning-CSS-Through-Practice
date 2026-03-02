@@ -1,13 +1,13 @@
 body {
-    background-color: #e6f7ff;
+    background-color: #e1eeed;
 }
 
 h1 {
-    color: darkblue;
+    color: rgb(16, 139, 0);
     text-align: center;
 }
 
 p {
     font-size: 18px;
-    color: darkred;
+    color: rgb(28, 0, 139);
 }
